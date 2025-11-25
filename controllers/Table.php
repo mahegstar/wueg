@@ -33,8 +33,8 @@ class Table extends REST_Controller
     {
         $offset = 0;
         $limit = 10;
-        $sort = 'id';
-        $order = 'DESC';
+        $sort = 'name';
+        $order = 'ASC';
         $where = '';
 
         if ($this->get('offset'))
